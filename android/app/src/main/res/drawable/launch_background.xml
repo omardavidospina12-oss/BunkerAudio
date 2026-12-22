@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla de inicio en Android muy viejo (antes de 6.0): fondo oscuro con la nota.
+     La versión completa, con el círculo del logo, está en drawable-v23. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/dr_bg" />
+    <item android:drawable="@drawable/ic_launcher_foreground" android:gravity="center" />
+</layer-list>

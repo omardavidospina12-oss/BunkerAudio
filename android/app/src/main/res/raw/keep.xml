@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R8 (shrinkResources) borra los recursos que solo se nombran desde Dart. audio_service busca
+     estos íconos por nombre: sin ellos, en la release no aparecía la notificación de reproducción
+     (ni controles en la pantalla de bloqueo). Pasó en la v1.0.2. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_music,@drawable/ic_heart,@drawable/ic_heart_filled,@drawable/ic_stat_download" />

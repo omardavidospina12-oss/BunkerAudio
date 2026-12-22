@@ -1,0 +1,41 @@
+# Compila un APK para probar, sin llaves ni secretos.
+# Se ejecuta en Actions → "Compilar APK de prueba" → Run workflow, y al subir cambios a main.
+# El APK queda abajo, en "Artifacts". Se firma con una llave temporal distinta cada vez: para
+# instalar otro encima hay que desinstalar el anterior. Para repartir la app, usar "APK firmado".
+name: Compilar APK de prueba
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.1'
+          cache: true
+      - run: flutter pub get
+      # Se informa de los problemas, pero no impiden obtener el APK si compila.
+      - run: flutter analyze --no-fatal-infos
+        continue-on-error: true
+      - run: flutter test
+        continue-on-error: true
+      - run: flutter build apk --release
+      - run: cp build/app/outputs/flutter-apk/app-release.apk BunkerAudio.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BunkerAudio
+          path: BunkerAudio.apk

@@ -1,0 +1,1290 @@
+{
+  "@@locale": "es",
+  "aboutBreBKey": "Llave Bre-B (Colombia)",
+  "aboutCode": "Código en GitHub",
+  "aboutCodeSoon": "Código en GitHub (próximamente)",
+  "aboutCopyKey": "Copiar llave",
+  "aboutDonateBody": "BunkerAudio es y seguirá siendo gratis, sin anuncios y sin funciones de pago. Si te gusta y quieres apoyar su desarrollo, puedes invitarme un café. Es totalmente voluntario.",
+  "aboutDonateButton": "Invítame un café",
+  "aboutDonateTitle": "Invítame un café ☕",
+  "aboutKeyCopied": "Llave copiada",
+  "aboutKofi": "Apoyar en Ko-fi",
+  "aboutLegal": "Aviso legal",
+  "aboutLibraries": "Licencias de las librerías",
+  "aboutLicense": "Licencia",
+  "aboutLicenseText": "© 2026 {author}. Software libre bajo la licencia GNU GPL-3.0: puedes usarlo, estudiarlo, modificarlo y compartirlo, siempre que las versiones que distribuyas sigan siendo GPL-3.0 e incluyan su código fuente.\n\nUsa yt-dlp (Unlicense) mediante youtubedl-android (GPL-3.0), con Python y QuickJS.",
+  "@aboutLicenseText": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutMadeBy": "Basada en DR Music Free, de Código Dan · Versión modificada, gratuita y de código abierto",
+  "aboutTitle": "Acerca de",
+  "aboutVersion": "Versión {version} · Android",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "backupExportSubtitle": "Guarda en un archivo tus me gusta, listas, historial, emisoras favoritas, letras corregidas y ajustes. No incluye los archivos de música.",
+  "backupExportTitle": "Exportar copia de seguridad",
+  "backupFileName": "bunkeraudio-copia-{date}.json",
+  "@backupFileName": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImport": "Importar",
+  "backupImportBody": "Copia con {summary}.\n\nReemplaza tus me gusta, listas, historial, emisoras favoritas y ajustes actuales. Tus canciones descargadas en este celular se conservan.",
+  "@backupImportBody": {
+    "placeholders": {
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportBodyDated": "Copia del {date} con {summary}.\n\nReemplaza tus me gusta, listas, historial, emisoras favoritas y ajustes actuales. Tus canciones descargadas en este celular se conservan.",
+  "@backupImportBodyDated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportFailed": "No se pudo importar: {error}",
+  "@backupImportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportSubtitle": "Recupera todo desde un archivo exportado (en este u otro celular).",
+  "backupImportTileTitle": "Importar copia de seguridad",
+  "backupImportTitle": "¿Importar esta copia?",
+  "backupImported": "Copia importada: {summary}",
+  "@backupImported": {
+    "placeholders": {
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "backupNotBackup": "El archivo no es una copia de BunkerAudio.",
+  "backupSaveFailed": "No se pudo guardar la copia: {error}",
+  "@backupSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSaved": "Copia guardada: {summary}",
+  "@backupSaved": {
+    "placeholders": {
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSumLiked": "{count} me gusta",
+  "@backupSumLiked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSumPlaylists": "{count, plural, =1{1 lista} other{{count} listas}}",
+  "@backupSumPlaylists": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSumPlays": "{count, plural, =1{1 escucha en el historial} other{{count} escuchas en el historial}}",
+  "@backupSumPlays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSumStations": "{count, plural, =1{1 emisora favorita} other{{count} emisoras favoritas}}",
+  "@backupSumStations": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupTooNew": "La copia es de una versión más nueva de la app. Actualiza la app primero.",
+  "batteryAllow": "Permitir",
+  "batteryAutostartDone": "Ya lo activé",
+  "batteryAutostartText": "Busca \"BunkerAudio\" en la lista y activa el interruptor. Android no deja comprobarlo, así que márcalo aquí cuando lo hayas hecho.",
+  "batteryAutostartTitle": "Activar inicio automático",
+  "batteryDone": "Listo",
+  "batteryIntro": "Con estos pasos la música sigue sonando con la pantalla apagada.",
+  "batteryIntroXiaomi": "Tu {manufacturer} ({model}) con HyperOS cierra las apps en segundo plano para ahorrar batería. Con estos pasos la música sigue sonando con la pantalla apagada.",
+  "@batteryIntroXiaomi": {
+    "placeholders": {
+      "manufacturer": {
+        "type": "String"
+      },
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "batteryNotifText": "Los controles de la música aparecen en la notificación y en la pantalla de bloqueo.",
+  "batteryNotifTitle": "Permitir notificaciones",
+  "batteryOpenAutostart": "Abrir inicio automático",
+  "batteryRemoveRestriction": "Quitar restricción",
+  "batteryRestrictText": "Toca \"Quitar restricción\" y acepta \"Permitir\".",
+  "batteryRestrictTextXiaomi": "Toca \"Quitar restricción\" y acepta. Si no aparece el aviso, entra a \"Ajustes de batería\" y elige \"Sin restricciones\".",
+  "batteryRestrictTitle": "Batería: Sin restricciones",
+  "batterySettings": "Ajustes de batería",
+  "batteryTip": "Consejo extra: en Recientes, mantén presionada la tarjeta de BunkerAudio y toca el candado. Así HyperOS no la cierra al limpiar la memoria.",
+  "batteryTitle": "Música sin cortes",
+  "bgAurora": "Aurora",
+  "bgBlack": "Negro (ahorra batería)",
+  "bgBlue": "Azul DR",
+  "bgCover": "Colores de la carátula",
+  "bgNight": "Noche violeta",
+  "bgPickerHint": "Se aplica a toda la app.",
+  "bgSunset": "Atardecer",
+  "collAddAllToList": "Añadir todo a una lista",
+  "collAlbum": "Álbum",
+  "collAlbums": "Álbumes",
+  "collAlbumsEmpty": "Se llenan con canciones oficiales de YouTube Music que tengas en Me gusta o descargadas.",
+  "collAllDownloaded": "Todo descargado",
+  "collArtist": "Artista",
+  "collArtists": "Artistas",
+  "collArtistsEmpty": "Aparecen al dar \"Me gusta\" o descargar canciones.",
+  "collAutoList": "Lista automática",
+  "collDownloadSongs": "Descargar {songs}",
+  "@collDownloadSongs": {
+    "placeholders": {
+      "songs": {
+        "type": "String"
+      }
+    }
+  },
+  "collDownloadingSnack": "Descargando {songs}. Mira el avance en Descargas.",
+  "@collDownloadingSnack": {
+    "placeholders": {
+      "songs": {
+        "type": "String"
+      }
+    }
+  },
+  "collDurationHours": "{hours} h {minutes} min",
+  "@collDurationHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "collDurationMinutes": "{minutes} min",
+  "@collDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "collEmptyTitle": "Nada por aquí todavía",
+  "collGenre": "Género",
+  "collGenreEmptyText": "Abre el menú ⋮ de una canción y elige \"Género\".",
+  "collGenreEmptyTitle": "Sin canciones en este género",
+  "collGenreRemove": "Quitar de este género",
+  "collGenres": "Géneros",
+  "collLiked": "Tus me gusta",
+  "collLikedEmptyText": "Toca el corazón en una canción, en \"Reproduciendo\" o en la notificación.",
+  "collLikedEmptyTitle": "Aún no tienes favoritas",
+  "collLikedRemove": "Quitar de Tus me gusta",
+  "collMixKind": "Mix · {subtitle}",
+  "@collMixKind": {
+    "placeholders": {
+      "subtitle": {
+        "type": "String"
+      }
+    }
+  },
+  "collMoreOptions": "Más opciones",
+  "collNewGenre": "Nuevo género",
+  "collStartRadio": "Iniciar radio",
+  "commonCancel": "Cancelar",
+  "commonClose": "Cerrar",
+  "commonCreate": "Crear",
+  "commonDelete": "Eliminar",
+  "commonOk": "Aceptar",
+  "commonPlay": "Reproducir",
+  "commonRename": "Cambiar nombre",
+  "commonRetry": "Reintentar",
+  "commonSave": "Guardar",
+  "commonShuffle": "Aleatorio",
+  "commonSongCount": "{count, plural, =0{Sin canciones} =1{1 canción} other{{count} canciones}}",
+  "@commonSongCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commonUnknownArtist": "Artista desconocido",
+  "@commonUnknownArtist": {
+    "description": "Solo para mostrar. El valor interno 'Artista desconocido' no se traduce."
+  },
+  "coreNotificationChannel": "Reproducción",
+  "coreNotificationChannelDescription": "Controles de la música que está sonando",
+  "dlCancelAll": "Cancelar todas",
+  "dlCancelText": "¿Cancelar todas las descargas pendientes?",
+  "dlCancelTitle": "Cancelar descargas",
+  "dlClearFailed": "Quitar las fallidas",
+  "dlDoneMessage": "Descargada: {title}",
+  "@dlDoneMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "dlDownloaded": "Descargadas",
+  "dlEmptyText": "Abre el menú ⋮ de una canción y toca \"Descargar\". Se guardan en M4A con carátula en la carpeta Música/BunkerAudio.",
+  "dlEmptyTitle": "Aún no hay descargas",
+  "dlError": "Error",
+  "dlFailedMessage": "No se pudo descargar \"{title}\": {error}",
+  "@dlFailedMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "dlFolder": "Música/BunkerAudio",
+  "dlNotification": "{current} de {total} · {title}",
+  "@dlNotification": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "dlOffline": "Suenan sin internet",
+  "dlPreparing": "Preparando (yt-dlp)…",
+  "dlProgress": "Descargando {percent} %",
+  "@dlProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dlQueueHeader": "Descargando · {songs} en cola",
+  "@dlQueueHeader": {
+    "placeholders": {
+      "songs": {
+        "type": "String"
+      }
+    }
+  },
+  "dlQueued": "En cola",
+  "dlRemove": "Quitar",
+  "dlSaving": "Guardando con carátula…",
+  "dlTitle": "Descargas",
+  "dlWithErrors": "Con errores",
+  "filtAllGenres": "Todos los géneros",
+  "filtClear": "Borrar filtro",
+  "filtGenreTitle": "Género",
+  "filtHintHere": "Filtrar en esta lista",
+  "filtHintLibrary": "Filtrar en tu biblioteca",
+  "filtNoResultsText": "Ninguna canción coincide con el filtro.",
+  "filtNoResultsTitle": "Sin resultados",
+  "filtSortArtist": "Artista",
+  "filtSortMostPlayed": "Más escuchadas",
+  "filtSortName": "Nombre",
+  "filtSortOriginal": "Predeterminado",
+  "filtSortRecent": "Recientes",
+  "filtSortTitle": "Ordenar por",
+  "fmtGoodAfternoon": "Buenas tardes",
+  "fmtGoodEvening": "Buenas noches",
+  "fmtGoodMorning": "Buenos días",
+  "globeBannerCount": "Gira el mundo: {stations} emisoras en {places} lugares",
+  "@globeBannerCount": {
+    "placeholders": {
+      "stations": {
+        "type": "int"
+      },
+      "places": {
+        "type": "int"
+      }
+    }
+  },
+  "globeBannerEmpty": "Gira el mundo y escucha emisoras en vivo de cualquier ciudad",
+  "globeGoToMyCountry": "Ir a mi país",
+  "globeHint": "Gira el globo y pon un punto en la mira, o tócalo para escucharlo. {stations} emisoras en {places} lugares.",
+  "@globeHint": {
+    "placeholders": {
+      "stations": {
+        "type": "int"
+      },
+      "places": {
+        "type": "int"
+      }
+    }
+  },
+  "globeListen": "Escuchar",
+  "globeLoadError": "No se pudieron cargar las emisoras. Revisa tu conexión.",
+  "globeLoading": "Cargando emisoras del mundo…",
+  "globeNoName": "Sin nombre",
+  "globePreparing": "Preparando el globo…",
+  "globeTitle": "Globo de radios",
+  "globeZoomIn": "Acercar",
+  "globeZoomOut": "Alejar",
+  "histClear": "Borrar historial",
+  "histClearText": "Se borran todas las escuchas y los conteos. Los mixes empezarán de cero.",
+  "histDate": "{day} {month}",
+  "@histDate": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "histDateYear": "{day} {month} {year}",
+  "@histDateYear": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "histEmptyText": "Aquí aparecen las canciones que escuchas.",
+  "histEmptyTitle": "Historial vacío",
+  "histMonths": "ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic",
+  "@histMonths": {
+    "description": "Meses abreviados separados por comas (12, sin espacios)."
+  },
+  "histSkipped": "saltada",
+  "histTitle": "Historial",
+  "histToday": "Hoy",
+  "histYesterday": "Ayer",
+  "homeBatteryBody": "Tu Xiaomi cierra apps en segundo plano. Ajústalo en 1 minuto.",
+  "homeBatteryTitle": "Evita que la música se corte",
+  "homeExplore": "Explorar",
+  "homeForYou": "Para ti",
+  "homeForYouBecause": "Porque escuchas {names}",
+  "@homeForYouBecause": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "homeForYouError": "No se pudieron buscar recomendaciones. Revisa tu conexión.",
+  "homeForYouLoading": "Buscando canciones para ti…",
+  "homeForYouTopPlayed": "Según lo que más escuchas",
+  "homeGenreSpanishRock": "Rock en español",
+  "homeGreetingName": "{greeting}, {name}",
+  "@homeGreetingName": {
+    "description": "Saludo de la hora (greeting) con el nombre del usuario.",
+    "placeholders": {
+      "greeting": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeListAnd": "{first} y {last}",
+  "@homeListAnd": {
+    "description": "Final de una lista: \"A, B y C\".",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixesHint": "{count, plural, =1{Escucha 1 canción más (al menos 30 s), descárgala o dale Me gusta para tu primer mix.} other{Escucha {count} canciones más (al menos 30 s cada una), descárgalas o dales Me gusta para tu primer mix.}}",
+  "@homeMixesHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeOtherRecommendations": "Otras recomendaciones",
+  "homePlayAll": "Reproducir todo",
+  "homeRecentSearches": "Búsquedas recientes",
+  "homeRecentlyPlayed": "Escuchadas hace poco",
+  "homeYourMixes": "Tus mixes",
+  "karaokeExit": "Salir del karaoke",
+  "karaokeMode": "Modo karaoke",
+  "karaokeNothingPlaying": "Nada sonando",
+  "languageSystem": "Idioma del celular",
+  "languageTitle": "Idioma",
+  "legalAccept": "Entendido",
+  "legalPoint1": "BunkerAudio es un proyecto personal y educativo, sin fines de lucro. No tiene anuncios, no cobra nada y no recoge tus datos.",
+  "legalPoint2": "Respeta los derechos de autor de artistas y sellos. No descargues ni compartas contenido protegido sin permiso.",
+  "legalPoint3": "Respeta los Términos de servicio de YouTube. Eres responsable del uso que le des a la app.",
+  "legalPoint4": "Las letras provienen de LRCLIB y pertenecen a sus autores; solo se muestran para uso personal.",
+  "legalPoint5": "No está afiliado, patrocinado ni respaldado por YouTube ni Google.",
+  "legalTitle": "Antes de empezar",
+  "libAllowAccess": "Permitir acceso",
+  "libDownloadingCount": "Descargando {count}…",
+  "@libDownloadingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libListSubtitle": "Lista · {songs}",
+  "@libListSubtitle": {
+    "placeholders": {
+      "songs": {
+        "type": "String"
+      }
+    }
+  },
+  "libListsEmpty": "Crea una lista con \"Nueva\" o desde el menú ⋮ de cualquier canción.",
+  "libNew": "Nueva",
+  "libFolders": "Carpetas",
+  "collFolder": "Carpeta",
+  "libOnPhone": "En tu celular",
+  "libOpenSettings": "Abrir ajustes",
+  "libPermBlocked": "Android bloqueó el permiso. Abre los ajustes de la app, entra a Permisos y activa \"Música y audio\".",
+  "libPermText": "BunkerAudio necesita permiso para leer tus archivos de audio. Solo los lee para reproducirlos: no los sube a ningún lado ni los modifica.",
+  "libPermTitle": "Escucha la música de tu celular",
+  "libPhoneEmptyText": "Aquí aparecen tus MP3, M4A, FLAC… y las canciones que descargues con BunkerAudio.",
+  "libPhoneEmptyTitle": "No hay música en el celular",
+  "libPhoneReadError": "No se pudo leer la música: {error}",
+  "@libPhoneReadError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "libPhoneSummary": "{local} del celular · {downloaded} descargadas con BunkerAudio",
+  "@libPhoneSummary": {
+    "placeholders": {
+      "local": {
+        "type": "String"
+      },
+      "downloaded": {
+        "type": "String"
+      }
+    }
+  },
+  "libRescan": "Volver a buscar música",
+  "libTitle": "Tu biblioteca",
+  "libYourLists": "Tus listas",
+  "lyricsAdjustSync": "Ajustar sincronía",
+  "lyricsAdvanceButton": "Adelantar 0,5 s",
+  "lyricsAdvanced": "Letra adelantada {seconds} s",
+  "@lyricsAdvanced": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsDecimalSeparator": ",",
+  "@lyricsDecimalSeparator": {
+    "description": "Separador decimal para los segundos de la sincronía."
+  },
+  "lyricsDelayButton": "Atrasar 0,5 s",
+  "lyricsDelayed": "Letra atrasada {seconds} s",
+  "@lyricsDelayed": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsDisabled": "La búsqueda de letras está apagada. Puedes activarla en Ajustes.",
+  "lyricsFailed": "No se pudo buscar la letra.",
+  "lyricsFetchAgain": "Buscar la letra de nuevo",
+  "lyricsFieldArtist": "Artista (opcional)",
+  "lyricsFieldTitle": "Título",
+  "lyricsGoSettings": "Ir a Ajustes",
+  "lyricsInstrumental": "Es una canción instrumental: no tiene letra.",
+  "lyricsKindInstrumental": "Instrumental",
+  "lyricsKindPlain": "Solo texto",
+  "lyricsKindSynced": "Sincronizada",
+  "lyricsManualError": "No se pudo buscar en LRCLIB. Revisa tu conexión.",
+  "lyricsManualHelp": "Corrige el título o el artista y elige la letra correcta. Se recordará para esta canción.",
+  "lyricsMinusTenth": "−0,1 s",
+  "lyricsNoResults": "Sin resultados. Prueba con menos palabras o sin el artista.",
+  "lyricsNoSong": "Pon una canción para ver su letra.",
+  "lyricsNone": "No encontramos la letra de esta canción.",
+  "lyricsOffline": "Sin conexión a internet. La letra se buscará cuando vuelva la conexión.",
+  "lyricsOriginal": "Original",
+  "lyricsPlusTenth": "+0,1 s",
+  "lyricsSameDuration": "misma duración",
+  "lyricsSaved": "Letra guardada para esta canción",
+  "lyricsSearchAgain": "Buscar de nuevo",
+  "lyricsSearchLrclib": "Buscar en LRCLIB",
+  "lyricsSearchManual": "Buscar letra",
+  "lyricsSearching": "Buscando la letra…",
+  "lyricsSearchingShort": "Buscando…",
+  "lyricsSource": "Letra: LRCLIB",
+  "lyricsSyncHelp": "Si la letra sale antes o después de lo que se canta, muévela. Se guarda para esta canción.",
+  "lyricsSyncOriginal": "Sincronía original",
+  "lyricsTitle": "Letra",
+  "lyricsUnavailable": "El servicio de letras no responde ahora. Prueba otra vez en un rato.",
+  "lyricsUnsynced": "Letra sin sincronizar",
+  "lyricsWrong": "¿Letra equivocada? Buscar a mano",
+  "mixArtistSubtitle": "{name} y más",
+  "@mixArtistSubtitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mixArtistTitle": "Mix de {name}",
+  "@mixArtistTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mixDailySubtitle": "Cambia cada día · {day}/{month}",
+  "@mixDailySubtitle": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "mixDailyTitle": "Mix diario",
+  "mixGenreSubtitle": "Tu música de {genre}",
+  "@mixGenreSubtitle": {
+    "placeholders": {
+      "genre": {
+        "type": "String"
+      }
+    }
+  },
+  "mixGenreTitle": "Mix de {genre}",
+  "@mixGenreTitle": {
+    "placeholders": {
+      "genre": {
+        "type": "String"
+      }
+    }
+  },
+  "mixMonthSubtitle": "Tus últimos 30 días",
+  "mixMonthTitle": "Lo más escuchado del mes",
+  "mixTopSubtitle": "Las que más has escuchado",
+  "mixTopTitle": "Tus favoritas de siempre",
+  "playAddToPlaylist": "Añadir a lista",
+  "playFavoriteStation": "Emisora favorita",
+  "playLive": "EN VIVO",
+  "playLiveRadio": "RADIO EN VIVO",
+  "playShowSong": "Canción",
+  "playShowVideo": "Video",
+  "playVideoFullscreen": "Pantalla completa",
+  "playVideoExit": "Salir de pantalla completa",
+  "playVideoNone": "Esta canción no tiene video",
+  "playVideoFailed": "No se pudo cargar el video. Toca para reintentar.",
+  "playMore": "Más",
+  "playNext": "Siguiente",
+  "playNextStation": "Emisora siguiente",
+  "playNowPlayingUpper": "REPRODUCIENDO",
+  "playPause": "Pausar",
+  "playPrevStation": "Emisora anterior",
+  "playPrevious": "Anterior",
+  "playRepeatAll": "Repetir: todas",
+  "playRepeatOff": "Repetir: no",
+  "playRepeatOne": "Repetir: una",
+  "playShuffleOff": "Aleatorio: no",
+  "playShuffleOn": "Aleatorio: sí",
+  "playUnfavoriteStation": "Quitar de emisoras favoritas",
+  "playerFavoriteStation": "Emisora favorita",
+  "playerInterrupted": "Se interrumpió \"{title}\". Revisa tu conexión.",
+  "@playerInterrupted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "playerLike": "Me gusta",
+  "playerLocalMissing": "\"{title}\" ya no está en el celular.",
+  "@playerLocalMissing": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "playerPlayError": "No se pudo reproducir \"{title}\": {error}",
+  "@playerPlayError": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playerRadioCut": "Se cortó la radio. Revisa tu conexión.",
+  "playerStationError": "No se pudo conectar con \"{name}\". Prueba otra emisora.",
+  "@playerStationError": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "playerUnfavoriteStation": "Quitar de emisoras favoritas",
+  "playerUnlike": "Quitar de Tus me gusta",
+  "playlistAddTitle": "Añadir a una lista",
+  "playlistAdded": "Añadida a \"{name}\"",
+  "@playlistAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistAddedMany": "{count, plural, =1{Se añadió 1 canción a \"{name}\"} other{Se añadieron {count} canciones a \"{name}\"}}",
+  "@playlistAddedMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistAlreadyIn": "Ya estaba en \"{name}\"",
+  "@playlistAlreadyIn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistDeleteAction": "Borrar",
+  "playlistDeleteText": "¿Borrar \"{name}\"? Las canciones no se borran de tu biblioteca ni de Descargas.",
+  "@playlistDeleteText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistDeleteTitle": "Borrar lista",
+  "playlistEmptyText": "Busca una canción, abre su menú ⋮ y elige \"Añadir a una lista\".",
+  "playlistEmptyTitle": "Lista vacía",
+  "playlistGone": "Esta lista ya no existe",
+  "playlistKind": "Lista",
+  "playlistNameHint": "Nombre",
+  "playlistNew": "Nueva lista",
+  "playlistOptions": "Opciones de la lista",
+  "playlistRemoveGenre": "Quitar género",
+  "playlistRemoved": "Quitada: {title}",
+  "@playlistRemoved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "playlistRename": "Renombrar",
+  "playlistRenameTitle": "Renombrar lista",
+  "playlistReorderHint": "Mantén presionado ≡ para cambiar el orden. Desliza para quitar.",
+  "playlistUndo": "Deshacer",
+  "queueAutoplayHeader": "Reproducción automática: parecidas",
+  "queueAutoplayOff": "La reproducción automática está apagada (Ajustes).",
+  "queueAutoplayOn": "Cuando se acabe, seguirá con canciones parecidas (reproducción automática).",
+  "queueRadioFills": "{name} · se llena sola",
+  "@queueRadioFills": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "queueTitle": "A continuación",
+  "radioAddFavorite": "Emisora favorita",
+  "radioArtistNoSongs": "No se encontraron canciones de {name}.",
+  "@radioArtistNoSongs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "radioClear": "Borrar",
+  "radioCountry": "País",
+  "radioEmptyHint": "Toca una emisora para escucharla. Con el corazón ♡ la guardas en tus favoritas.",
+  "radioFavorites": "Emisoras favoritas",
+  "radioGenre80s": "Años 80",
+  "radioGenre90s": "Años 90",
+  "radioGenreBallads": "Baladas",
+  "radioGenreChristian": "Cristiana",
+  "radioGenreClassicRock": "Rock clásico",
+  "radioGenreClassical": "Clásica",
+  "radioGenreElectronic": "Electrónica",
+  "radioGenreNews": "Noticias",
+  "radioGenrePopular": "Popular",
+  "@radioGenrePopular": {
+    "description": "Género colombiano (música popular)."
+  },
+  "radioGenreRancheras": "Rancheras",
+  "radioGenreReggaeton": "Reguetón",
+  "radioGenreSoulRnb": "Soul y R&B",
+  "radioGenreWorldNews": "Noticias del mundo",
+  "radioLive": "Radio en vivo",
+  "radioLoadError": "No se pudo cargar la radio. Revisa tu conexión.",
+  "radioLoadErrorRetry": "No se pudo cargar. Reintentar",
+  "radioNoConnection": "Sin conexión con Radio Browser ({error})",
+  "@radioNoConnection": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "radioNoCountryStations": "No hay emisoras para este país.",
+  "radioNoResults": "No se encontraron emisoras. Prueba en \"Todo el mundo\".",
+  "radioOfName": "Radio de {name}",
+  "@radioOfName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "radioOnlyIn": "Solo {country}",
+  "@radioOnlyIn": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "radioPlaying": "Sonando",
+  "radioPopularIn": "Populares en {country}",
+  "@radioPopularIn": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "radioPreparingArtist": "Preparando la radio de {name}…",
+  "@radioPreparingArtist": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "radioRecent": "Escuchadas hace poco",
+  "radioRemoveFavorite": "Quitar de favoritas",
+  "radioSearchCountry": "Buscar país",
+  "radioSearchHint": "Emisora o género (salsa, noticias…)",
+  "radioStart": "Iniciar radio",
+  "radioStartArtistSubtitle": "Sus canciones y otras parecidas, sin fin",
+  "radioStartError": "No se pudo iniciar la radio: {error}",
+  "@radioStartError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "radioStationCount": "{count, plural, =1{1 emisora} other{{count} emisoras}}",
+  "@radioStationCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "radioTrackStarted": "Radio de \"{title}\": se irá llenando con canciones parecidas",
+  "@radioTrackStarted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "radioViewArtist": "Ver artista",
+  "radioWorldwide": "Todo el mundo",
+  "searchAlbum": "Álbum",
+  "searchAlbumsOf": "Álbumes de {name}",
+  "@searchAlbumsOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchClear": "Borrar",
+  "searchEmptyText": "Los resultados vienen de YouTube.",
+  "searchEmptyTitle": "Busca canciones, artistas o álbumes",
+  "searchEndCount": "{count, plural, =1{1 canción · no hay más resultados} other{{count} canciones · no hay más resultados}}",
+  "@searchEndCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchFailed": "No se pudo buscar",
+  "searchFromYoutube": "En YouTube",
+  "searchHint": "¿Qué quieres escuchar?",
+  "searchInYourMusic": "En tu música",
+  "searchLoadMoreFailed": "No se pudieron cargar más. Reintentar",
+  "searchLoadingMore": "Cargando más canciones…",
+  "searchLongVideos": "Álbumes completos y en vivo (un solo video)",
+  "searchMineHint": "Busca en tu música",
+  "searchMineNoneText": "Prueba con otras palabras o búscala en YouTube.",
+  "searchMineNoneTitle": "No está en tu música",
+  "searchMineOnYoutube": "Buscar en YouTube",
+  "searchMineStartText": "Música del celular, descargas, me gusta y listas. Al instante y sin internet.",
+  "searchMineStartTitle": "Busca en lo tuyo",
+  "searchMoreOptions": "Más opciones",
+  "searchNoAlbums": "Sin álbumes",
+  "searchNoAlbumsText": "Busca el nombre de un artista para ver sus álbumes.",
+  "searchNoArtists": "Sin artistas",
+  "searchNoPlaylists": "Sin listas",
+  "searchNoResults": "Sin resultados",
+  "searchPlaylist": "Lista",
+  "searchRecent": "Búsquedas recientes",
+  "searchRemove": "Quitar",
+  "searchScopeAll": "Todo",
+  "searchScopeMine": "Mi música",
+  "searchScopeYoutube": "YouTube",
+  "searchSearching": "Buscando en YouTube…",
+  "searchSeeAllMine": "{count, plural, =1{Ver 1 canción} other{Ver las {count}}}",
+  "@searchSeeAllMine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchSwipeForMore": "Desliza para ver más",
+  "searchTabAlbums": "Álbumes",
+  "searchTabArtists": "Artistas",
+  "searchTabPlaylists": "Listas",
+  "searchTabSongs": "Canciones",
+  "searchTryOtherWords": "Prueba con otras palabras.",
+  "setAboutSubtitle": "Versión, licencia y uso responsable",
+  "setAboutTitle": "Acerca de y aviso legal",
+  "setAllReady": "Todo listo",
+  "setAutoGenresSubtitle": "Busca el género de tus canciones en Deezer e iTunes. El que pongas a mano o traiga el archivo se respeta.",
+  "setAutoGenresTitle": "Géneros automáticos",
+  "setAutoplaySubtitle": "Cuando se acaba la cola, sigue con canciones parecidas a la última (como en YouTube). No repite lo que escuchaste en los últimos 7 días.",
+  "setAutoplayTitle": "Reproducción automática",
+  "setBackgroundTitle": "Fondo",
+  "setBatteryAutostartPending": "Falta ajustar la batería o el inicio automático",
+  "setBatteryPending": "Falta ajustar la batería",
+  "setChecking": "Comprobando…",
+  "setCoversEmbedDialogBody": "Las carátulas encontradas en internet se guardarán dentro de cada archivo de música (con FFmpeg), para que también se vean en otros reproductores y en el PC.\n\nEsto modifica tus archivos. Android te pedirá permiso antes de cambiarlos; el audio no se toca.",
+  "setCoversEmbedDialogTitle": "¿Guardar carátulas en los archivos?",
+  "setCoversEnable": "Activar",
+  "setCoversNoneChanged": "No se modificó ningún archivo.",
+  "setCoversNonePending": "No hay carátulas pendientes: se guardarán cuando se encuentren nuevas.",
+  "setCoversSaveFailed": "No se pudieron guardar: {error}",
+  "@setCoversSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "setCoversSaveNow": "Guardar ahora ({count} pendientes)",
+  "@setCoversSaveNow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "setCoversSaved": "Carátulas guardadas en {ok} archivos.",
+  "@setCoversSaved": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      }
+    }
+  },
+  "setCoversSavedSomeFailed": "Carátulas guardadas en {ok} archivos; {failed} no se pudieron (formato no compatible o archivo protegido).",
+  "@setCoversSavedSomeFailed": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
+  "setCoversSaving": "Guardando carátulas…",
+  "setEmbedCoversSubtitle": "Las mete dentro de cada canción para verlas también en otros reproductores. Pide confirmación antes de modificar los archivos.",
+  "setEmbedCoversTitle": "Guardar carátulas en los archivos",
+  "setHeaderBackground": "Reproducción en segundo plano",
+  "setHeaderBackup": "Copia de seguridad",
+  "setHeaderCovers": "Carátulas de tu música",
+  "setHeaderInfo": "Información",
+  "setHeaderLyrics": "Letras",
+  "setHeaderPerformance": "Rendimiento",
+  "setHeaderPersonal": "Personalización",
+  "setHeaderPlayback": "Reproducción",
+  "setLastTiming": "Última: {seconds} s",
+  "@setLastTiming": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "setLyricsSubtitle": "Letras sincronizadas de LRCLIB (lrclib.net) para la pantalla de letra y el karaoke. Las ya guardadas se ven aunque esté apagado y sin internet.",
+  "setLyricsTitle": "Buscar letras en internet",
+  "setNameEmpty": "Sin nombre: el saludo es solo \"Buenas tardes\"",
+  "setNameHint": "Cómo quieres que te saludemos",
+  "setNameTitle": "Tu nombre",
+  "setNoCutsTitle": "Que la música no se corte",
+  "setNoDataYet": "Aún no hay datos",
+  "setOnlineCoversSubtitle": "Para la música del celular que no trae carátula: se buscan por título y artista (Deezer, iTunes o YouTube) y se guardan para verlas sin internet.",
+  "setOnlineCoversTitle": "Buscar carátulas en internet",
+  "setPrefetchSubtitle": "Al buscar, prepara en segundo plano el primer resultado para que empiece antes. Usa un poco más de batería y datos.",
+  "setPrefetchTitle": "Precargar el primer resultado",
+  "setStartTimes": "Tiempos de inicio",
+  "setTitle": "Ajustes",
+  "setYtInfo": "YouTube cambia seguido. Si algo deja de sonar, actualiza.\nÚltima comprobación: {when}",
+  "@setYtInfo": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "setYtNever": "nunca",
+  "setYtUpdate": "Actualizar YouTube (yt-dlp)",
+  "setYtUpdateFailed": "No se pudo actualizar: {error}",
+  "@setYtUpdateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "setYtUpdating": "Actualizando…",
+  "shellAdjust": "Ajustar",
+  "shellBatteryText": "HyperOS puede cerrar BunkerAudio para ahorrar batería y cortar la música. Ajústalo en 1 minuto para que eso no pase.",
+  "shellBatteryTitle": "¿Escuchas con la pantalla apagada?",
+  "shellHome": "Inicio",
+  "shellLibrary": "Biblioteca",
+  "shellNotNow": "Ahora no",
+  "shellRadio": "Radio",
+  "shellSearch": "Buscar",
+  "shellSettings": "Ajustes",
+  "sleepEnd": "Fin",
+  "sleepEndOfTrack": "Al terminar la canción",
+  "sleepMinutes": "{count, plural, =1{1 minuto} other{{count} minutos}}",
+  "@sleepMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sleepOff": "Temporizador apagado",
+  "sleepPausesAtEnd": "La música se pausará al terminar la canción",
+  "sleepPausesIn": "La música se pausará en {minutes} min",
+  "@sleepPausesIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "sleepSubtitle": "El volumen baja poco a poco en los últimos 30 segundos y luego se pausa.",
+  "sleepTitle": "Temporizador para dormir",
+  "sleepTooltipEnd": "Se pausará al terminar la canción",
+  "sleepTooltipIn": "Se pausará en {time}",
+  "@sleepTooltipIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepTurnOff": "Apagar temporizador",
+  "trackAddToPlaylist": "Añadir a una lista",
+  "trackAddToQueue": "Añadir a la cola",
+  "trackAddToQueueDone": "Añadida al final de la cola",
+  "trackArtistRadio": "Radio de {artist}",
+  "@trackArtistRadio": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "trackCancelDownload": "Cancelar descarga",
+  "trackDeleteDownload": "Borrar descarga",
+  "trackDeleteDownloadHint": "Seguirá sonando por internet",
+  "trackDownload": "Descargar",
+  "trackDownloadDeleted": "Descarga borrada",
+  "trackDownloadError": "Error",
+  "trackDownloaded": "Descargada",
+  "trackDownloading": "Descargando \"{title}\"",
+  "@trackDownloading": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "trackGenre": "Género",
+  "trackLabelFullAlbum": "Álbum completo",
+  "trackLabelLive": "En vivo",
+  "trackLike": "Me gusta",
+  "trackLiked": "Añadida a Tus me gusta",
+  "trackMoreFrom": "Buscar más de {artist}",
+  "@trackMoreFrom": {
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "trackMoreOptions": "Más opciones",
+  "trackNoGenre": "Sin género",
+  "trackPlayNext": "Reproducir después",
+  "trackPlayNextDone": "Sonará después de la actual",
+  "trackPreparing": "Preparando",
+  "trackPreparingAudio": "Preparando audio… {seconds} s",
+  "@trackPreparingAudio": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "trackUpdatingEngine": "Actualizando motor de YouTube…",
+  "trackQueued": "En cola",
+  "trackRemoveFromPlaylist": "Quitar de esta lista",
+  "trackRetryDownload": "Reintentar descarga",
+  "trackSaving": "Guardando",
+  "trackStartRadio": "Iniciar radio",
+  "trackStartRadioHint": "Esta canción y otras parecidas, sin fin",
+  "trackUnlike": "Quitar de Tus me gusta",
+  "trackUnliked": "Quitada de Tus me gusta",
+  "updateCheck": "Buscar actualizaciones",
+  "updateCheckFailed": "No se pudo revisar: {error}",
+  "@updateCheckFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "updateChecking": "Buscando…",
+  "updateDownloadApk": "Descargar APK",
+  "updateDownloadApkSize": "Descargar APK ({mb} MB)",
+  "@updateDownloadApkSize": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "updateHttpError": "GitHub respondió {code}. Intenta más tarde.",
+  "@updateHttpError": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "updateInstallHint": "Al descargar, abre el APK desde las notificaciones o la carpeta Descargas para instalarlo. Tus me gusta, listas y descargas se conservan.",
+  "updateLater": "Más tarde",
+  "updateNews": "Novedades",
+  "updateNoNotes": "Sin descripción.",
+  "updateNoReleases": "Todavía no hay versiones publicadas.",
+  "updateNoRepo": "Las actualizaciones llegarán cuando se publique el repositorio en GitHub.",
+  "updateOffline": "Sin conexión a internet.",
+  "updateTimeout": "GitHub no respondió. Intenta más tarde.",
+  "updateTitle": "Hay una nueva versión",
+  "updateUpToDate": "Tienes la última versión ({current}).",
+  "@updateUpToDate": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      }
+    }
+  },
+  "updateVersionLine": "Versión {version} · tienes la {current}",
+  "@updateVersionLine": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "current": {
+        "type": "String"
+      }
+    }
+  },
+  "updateViewGithub": "Ver en GitHub",
+  "welcomeLyricsText": "Letras sincronizadas que avanzan con la canción.",
+  "welcomeLyricsTitle": "Letras y karaoke",
+  "welcomeNameHint": "Tu nombre (opcional)",
+  "welcomeNameLabel": "¿Cómo quieres que te saludemos?",
+  "welcomeNamePrivacy": "Tu nombre solo se guarda en este celular.",
+  "welcomeRadioText": "Gira el globo y escucha emisoras en vivo de cualquier ciudad.",
+  "welcomeRadioTitle": "Radio de todo el mundo",
+  "welcomeStart": "Empezar",
+  "welcomeSubtitle": "Gratis, sin anuncios y de código abierto.",
+  "welcomeTitle": "Te damos la bienvenida a BunkerAudio",
+  "welcomeYtText": "Busca, escucha y descarga para oír sin internet.",
+  "welcomeYtTitle": "Música de YouTube",
+  "worldAll": "Todos",
+  "worldByCountry": "Radios por país",
+  "worldContinentAfrica": "África",
+  "worldContinentAsia": "Asia",
+  "worldContinentCentralAmerica": "Centroamérica y el Caribe",
+  "worldContinentEurope": "Europa",
+  "worldContinentNorthAmerica": "Norteamérica",
+  "worldContinentOceania": "Oceanía",
+  "worldContinentOther": "Otros",
+  "worldContinentSouthAmerica": "Sudamérica",
+  "worldCountries": "{count, plural, =1{1 país} other{{count} países}}",
+  "@worldCountries": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "worldCountriesError": "No se pudo cargar la lista de países.",
+  "worldMostPlayed": "Las más escuchadas de {name} ({count})",
+  "@worldMostPlayed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "worldNoMatch": "Ningún país coincide.",
+  "worldNoStations": "No hay emisoras de este país.",
+  "worldNowYourCountry": "{name} es ahora tu país en Radio.",
+  "@worldNowYourCountry": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "worldRandomStation": "Emisora al azar",
+  "worldSearchHint": "Buscar país ({countries}, {stations})",
+  "@worldSearchHint": {
+    "placeholders": {
+      "countries": {
+        "type": "String"
+      },
+      "stations": {
+        "type": "String"
+      }
+    }
+  },
+  "worldStations": "{count, plural, =1{1 emisora} other{{formatted} emisoras}}",
+  "@worldStations": {
+    "description": "formatted es el número con separador de miles.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "formatted": {
+        "type": "String"
+      }
+    }
+  },
+  "worldSurprise": "Sorpréndeme",
+  "worldSurpriseError": "No se pudo buscar emisoras. Revisa tu conexión.",
+  "worldTitle": "Explorar el mundo",
+  "worldUseAsMyCountry": "Usar como mi país",
+  "worldYourCountry": "Tu país",
+  "ytAlbumsAndSingles": "Álbumes y sencillos",
+  "ytAlreadyLatest": "Ya tienes la última versión",
+  "ytEmptyPlaylist": "Lista vacía",
+  "ytEmptyPlaylistText": "Esta lista no tiene canciones disponibles.",
+  "ytErrorNetwork": "Sin conexión a internet. Revisa tu Wi-Fi o tus datos e intenta de nuevo.",
+  "ytErrorRejected": "YouTube rechazó la solicitud. Prueba \"Actualizar YouTube (yt-dlp)\" en Ajustes.",
+  "ytErrorUnavailable": "Este video no está disponible.",
+  "ytPlaylistKind": "Lista de YouTube",
+  "ytSongs": "Canciones",
+  "ytSourceDownloaded": "descargada",
+  "ytSourceMemory": "guardado",
+  "ytSourcePhone": "del celular",
+  "ytSourcePrefetched": "precargado",
+  "ytSourcePrefetching": "precarga en curso",
+  "ytSourceRadio": "radio",
+  "ytStartRadio": "Iniciar radio",
+  "ytUpdateFailed": "No se pudo actualizar",
+  "ytUpdatedTo": "Actualizado a {version}",
+  "@ytUpdatedTo": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

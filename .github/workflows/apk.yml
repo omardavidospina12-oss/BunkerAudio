@@ -1,0 +1,117 @@
+# Compila y firma el APK de BunkerAudio con la llave de los secretos del repositorio.
+# - Manual (Actions → "APK firmado" → Run workflow): deja el APK como artefacto para probarlo.
+# - Al subir una etiqueta vX.Y.Z: además crea un borrador de Release con el APK
+#   (se revisa y se publica a mano).
+# Solo se compila si pasa la "Prueba de la release" (YouTube en un emulador con la release).
+# La llave y sus contraseñas vienen de los secretos del repositorio; nunca están en el código.
+name: APK firmado
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  # Antes de firmar: la release recién instalada tiene que buscar en YouTube (prueba-release.yml).
+  prueba:
+    uses: ./.github/workflows/prueba-release.yml
+
+  apk:
+    needs: prueba
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.1'
+          cache: true
+
+      - name: Versión (de pubspec.yaml)
+        id: v
+        run: |
+          VERSION=$(grep -m1 '^version:' pubspec.yaml | sed -E 's/^version: *([^+ ]+).*/\1/')
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_REF_TYPE" = "tag" ] && [ "$GITHUB_REF_NAME" != "v$VERSION" ]; then
+            echo "::error::La etiqueta $GITHUB_REF_NAME no coincide con la versión de pubspec.yaml ($VERSION)"
+            exit 1
+          fi
+
+      - name: Novedades de la versión
+        if: github.ref_type == 'tag'
+        run: |
+          test -f ".github/release-notes/v${{ steps.v.outputs.version }}.md" || {
+            echo "::error::Falta .github/release-notes/v${{ steps.v.outputs.version }}.md"; exit 1; }
+
+      - name: Llave de firma
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::error::Falta el secreto ANDROID_KEYSTORE_BASE64"
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+
+      - run: flutter pub get
+
+      - name: Compilar APK
+        env:
+          DRMUSIC_KEYSTORE_PATH: ${{ runner.temp }}/release.jks
+          DRMUSIC_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          DRMUSIC_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          DRMUSIC_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: flutter build apk --release
+
+      - name: Verificar la firma (que no sea la llave de depuración)
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs build/app/outputs/flutter-apk/app-release.apk | tee firma.txt
+          ! grep -q "CN=Android Debug" firma.txt || { echo "::error::El APK está firmado con la llave de depuración"; exit 1; }
+
+      # En la v1.0.2 R8 borró estos íconos (solo se nombran desde Dart) y no salía la notificación
+      # de reproducción. Los conserva android/app/src/main/res/raw/keep.xml.
+      - name: Verificar los íconos de la notificación
+        run: |
+          AAPT2=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 | sort -V | tail -1)
+          "$AAPT2" dump resources build/app/outputs/flutter-apk/app-release.apk > recursos.txt
+          for r in ic_stat_music ic_heart ic_heart_filled ic_stat_download; do
+            grep -qE "drawable/$r\$" recursos.txt || { echo "::error::Falta drawable/$r en el APK (notificación)"; exit 1; }
+          done
+          echo "Íconos de la notificación presentes"
+
+      - name: Nombre final y suma SHA-256
+        run: |
+          mkdir dist
+          cp build/app/outputs/flutter-apk/app-release.apk "dist/BunkerAudio.apk"  # nombre fijo: releases/latest/download/BunkerAudio.apk
+          cd dist && sha256sum ./*.apk > SHA256SUMS.txt && cat SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BunkerAudio-v${{ steps.v.outputs.version }}
+          path: dist/
+
+      - name: Borrador de Release
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          name: BunkerAudio v${{ steps.v.outputs.version }}
+          body_path: .github/release-notes/v${{ steps.v.outputs.version }}.md
+          files: dist/*
+          # Lo crea github-actions[bot] con el GITHUB_TOKEN del flujo (no una cuenta personal).
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Borrar la llave
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.jks"

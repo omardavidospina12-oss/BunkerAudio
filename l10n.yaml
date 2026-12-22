@@ -1,0 +1,6 @@
+# Traducciones de la app: español (principal), inglés y portugués.
+arb-dir: lib/l10n
+template-arb-file: app_es.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false

@@ -1,0 +1,88 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# ============================================================
+# DR Music Free: NUNCA subir secretos ni archivos pesados
+# ============================================================
+# Firma del APK (keystore y contraseñas)
+*.keystore
+*.jks
+key.properties
+**/key.properties
+*.p12
+*.pem
+# Variables de entorno y secretos
+.env
+.env.*
+*.secret
+secrets/
+# Compilados (se publican en GitHub Releases, no en git)
+*.apk
+*.aab
+*.apks
+*.idsig
+dist/
+# Música, video y archivos pesados
+*.mp3
+*.m4a
+*.aac
+*.opus
+*.ogg
+*.oga
+*.webm
+*.flac
+*.wav
+*.wma
+*.mp4
+*.mkv
+*.zip
+*.7z
+*.rar
+# Ajustes locales de Claude Code
+.claude/settings.local.json

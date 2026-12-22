@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mientras arranca: logo de BunkerAudio sobre el fondo oscuro (igual con tema claro u oscuro). -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Detrás de Flutter: el mismo fondo oscuro, para que nunca se vea un pantallazo negro o blanco. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/dr_bg</item>
+    </style>
+</resources>
